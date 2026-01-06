@@ -9,3 +9,6 @@
 - [1/6](./1월-6일)
 ### Else
 - [wordcloud](./w2m5-wordcloud)
+
+## Team
+- [Week2](./team_w2)
