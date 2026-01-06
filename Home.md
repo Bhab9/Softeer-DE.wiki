@@ -6,3 +6,4 @@
 
 ## Week 2
 - [1/5](./1월-5일)
+- [wordcloud](./w2m5-wordcloud)
