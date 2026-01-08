@@ -8,9 +8,11 @@
 - [1/5](./1월-5일)
 - [1/6](./1월-6일)
 - [1/7](./1월-7일)
+- [1/8](./1월-8일)
 
 ### Else
 - [wordcloud](./w2m5-wordcloud)
 
 ## Team
 - [Week2](./team_w2)
+- [Week2_TeamWiki](./teamWiki_Week2)
